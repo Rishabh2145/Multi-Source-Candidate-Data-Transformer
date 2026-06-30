@@ -1,0 +1,111 @@
+{
+    "name": "Rishabh Kumar",
+    "emails": [
+        "eightfold@example.com",
+        "rishabrbl2005@gmail.com"
+    ],
+    "phones": [
+        "+919876543210",
+        "+919264968987"
+    ],
+    "skills": [
+        "Python",
+        "React",
+        "SQL",
+        "C",
+        "C++",
+        "CSS",
+        "Express",
+        "Git",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "MongoDB",
+        "MySQL",
+        "Node.js",
+        "Tailwind"
+    ],
+    "education": [
+        "B.Tech CSE",
+        "National Institute of T echnology Srinagar, B.Tech Computer Science &",
+        "Proposed Vi-TrackFormer, a hybrid CNN-Transformer framework for joint cattle behavior detection, tracking, and"
+    ],
+    "experience": [
+        "Software Engineer",
+        "focus on Software Development, Data Structures & Algorithms, Problem Solving, and AI/ML. I have hands-on",
+        "experience building scalable web applications using Next.js, React, Node.js, JavaScript, and modern full-stack",
+        "problem solving with complexity analysis. I am eager to contribute to impactful engineering projects and grow as a",
+        "Software Development Engineer by building efficient, reliable, and high-performance software systems.",
+        "Engineering",
+        "Experience",
+        "Full-Stack Intern, Zonvoir Technologies Pvt. Ltd. Lucknow 2025-12 - 2026-02",
+        "Research Intern, National Institute of Technology , Kurukshetra 2025-01 - 2025-02"
+    ],
+    "confidence": {
+        "full_name": 0.95,
+        "emails": 0.95,
+        "phones": 0.95,
+        "skills": 0.95,
+        "education": 0.95,
+        "experience": 0.95,
+        "overall_confidence": 0.95
+    },
+    "overall_confidence": 0.95,
+    "provenance": [
+        {
+            "field": "full_name",
+            "source": "recruiter_csv",
+            "method": "structured_parser"
+        },
+        {
+            "field": "emails",
+            "source": "recruiter_csv",
+            "method": "structured_parser"
+        },
+        {
+            "field": "emails",
+            "source": "resume_pdf",
+            "method": "regex_pdf_parser"
+        },
+        {
+            "field": "phones",
+            "source": "recruiter_csv",
+            "method": "structured_parser"
+        },
+        {
+            "field": "phones",
+            "source": "resume_pdf",
+            "method": "regex_pdf_parser"
+        },
+        {
+            "field": "skills",
+            "source": "recruiter_csv",
+            "method": "structured_parser"
+        },
+        {
+            "field": "skills",
+            "source": "resume_pdf",
+            "method": "regex_pdf_parser"
+        },
+        {
+            "field": "education",
+            "source": "recruiter_csv",
+            "method": "structured_parser"
+        },
+        {
+            "field": "education",
+            "source": "resume_pdf",
+            "method": "regex_pdf_parser"
+        },
+        {
+            "field": "experience",
+            "source": "recruiter_csv",
+            "method": "structured_parser"
+        },
+        {
+            "field": "experience",
+            "source": "resume_pdf",
+            "method": "regex_pdf_parser"
+        }
+    ]
+}

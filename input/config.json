@@ -1,0 +1,16 @@
+{
+    "select_fields": [
+        "full_name",
+        "emails",
+        "phones",
+        "skills",
+        "education",
+        "experience"
+    ],
+    "rename_fields": {
+        "full_name": "name"
+    },
+    "include_confidence": true,
+    "include_provenance": true,
+    "missing_policy": "null"
+}

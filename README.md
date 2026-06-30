@@ -202,3 +202,23 @@ output/candidate.json
 ```bash
 pytest
 ```
+
+## 📸 Application Screenshots
+
+### 1. Input Sources & Configuration
+
+The **Input Sources & Configuration** page allows users to upload and manage recruiter CSV and resume PDF files while configuring the fields that should appear in the final output JSON. Users can dynamically add, edit, or remove output fields without modifying the application code.
+
+<p align="center">
+  <img src="screenshots/inputSection.png" alt="Input Sources & Configuration" width="900"/>
+</p>
+
+---
+
+### 2. Dashboard & Output Preview
+
+The **Dashboard** provides an overview of the complete transformation pipeline, including parsing, normalization, merging, confidence calculation, provenance tracking, projection, and validation. After execution, the generated JSON output is displayed in the Output Preview panel along with the pipeline execution status.
+
+<p align="center">
+  <img src="screenshots/dashboard.png" alt="Dashboard & Output Preview" width="900"/>
+</p>
